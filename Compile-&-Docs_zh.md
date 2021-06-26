@@ -8,6 +8,7 @@
 
 ```shell
 pip install pyqt5 pyqt5-tools keystone capstone -i https://pypi.tuna.tsinghua.edu.cn/simple/
+pip install PyCryptodome -i https://pypi.tuna.tsinghua.edu.cn/simple/
 ```
 
 如果提示  error: Microsoft Visual C++ 14.0 is required. Get it with "Build Tools for Visual Studio"，则需要微软的 Visual C++ 库（仅仅下载该文件并不能解决问题）点击[链接](https://visualstudio.microsoft.com/visual-cpp-build-tools/)，下载好的工具包中，选择 `C++ build tools`，大概一两个G，安装好后重启即可。
