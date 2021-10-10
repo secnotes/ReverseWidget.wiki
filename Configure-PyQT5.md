@@ -25,6 +25,7 @@ PylUpdate 用于将需要翻译的内容转换为翻译源文件.ts，PyCharm �
 - Program `D:\Program Files\Python39\Scripts\pylupdate5.exe` 绝对路径
 - Arguments 填 `$FileName$ -ts $FileNameWithoutExtension$.ts`
 - Working directory 填 `$FileDir$`
+
 ![3](https://github.com/liyansong2018/ReverseWidget/blob/master/images/pyqt-wiki3.png)
 
 ### 配置 Qt语言家
