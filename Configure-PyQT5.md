@@ -8,8 +8,8 @@ pip install pyqt5 pyqt5-tools keystone-engine capstone -i https://pypi.tuna.tsin
 
 - QT Designer ，用于在 Pycharm 桌面中打开 `.ui` 文件（图形文件）
 
-![pyqt1](pyqt1.png)
+![](https://github.com/liyansong2018/ReverseWidget/blob/master/images/pyqt-wiki1.png)
 
 - PyUIC ，用于将 `.ui` 的 QT 界面转换为 python 文件，参数 `$FileName$ -o $FileNameWithoutExtension$.py`
 
-![pyqt2](pyqt2.png)
+![](https://github.com/liyansong2018/ReverseWidget/blob/master/images/pyqt-wiki2.png)
