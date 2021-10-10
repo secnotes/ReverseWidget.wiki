@@ -1,7 +1,5 @@
 # 编译和文档
 
-## 开箱即用的发行版
-
 这是业余时间编写的一个软件，可能存在一些Bug，正在不断完善中，恳请谅解
 
 ## 0x10 下载依赖
@@ -62,11 +60,9 @@ pyinstaller main.spec
 
 5.如果想整合为一个绿色包，可以使用 `Enigma Virtual Box` 等工具
 
-## 0x40 其他可能用到的步骤
+## 0x40 中英文翻译
 
-### 0x41 中英文翻译：
-
-#### 1.多语言翻译三部曲
+### 1.多语言翻译三部曲
 
 - 选择需要翻译的字符串，使用 `self.tr()` 将其包裹
 - 鼠标右击，选择工具 `External Tools -> PylUpdate`，或者直接输入命令，生成 `.ts` 语言文件
@@ -77,7 +73,7 @@ D:\Program Files\Python3\Scripts\pylupdate5.exe" main.py -ts main.ts
 
 - 鼠标右击，选中 `External Tools -> QtLinguist`，打开 Qt 语言家，在软件界面中，打开刚刚生成的 `.ts` 文件。填写相应的字符串对应的翻译语言即可。直接选择 `发布`
 
-#### 2.代码配置
+### 2.代码配置
 
 在 `main.py` 的 `init_ui` 函数中，定义一个 `.qm` 文件的专属 `QTranslator` 对象，分别对应不同的翻译文件
 
