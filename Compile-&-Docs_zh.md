@@ -53,8 +53,8 @@ pyinstaller main.spec
 
 3.关于闪退，这是由于keystone和capstone引擎造成的，需要手动将 `D:\Program Files\Python3\Lib\site-packages` 下的相关模块复制到相应目录
 
-- 将整个模块复制到 `.\dist\main` 文件夹
-- 将 capstone.dll 和 keystone 单独复制到 `.\dist\main` 根目录
+- 将整个模块复制到 `.\dist\main` 文件夹（非必须）
+- 将 capstone.dll 和 keystone.dll 单独复制到 `.\dist\main` 根目录
 
 4.没有图标，需要手动拷贝资源文件到 `.\dist\main` 目录下
 
