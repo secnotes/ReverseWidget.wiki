@@ -35,5 +35,6 @@ Qt语言家用于进行具体翻译，PyCharm 配置步骤如下：
 
 - Name 填 QtLinguist
 - Program 选 `D:\Program Files\Python39\Lib\site-packages\qt5_applications\Qt\bin\linguist.exe`
+- Working directory 填 `$ProjectFileDir$`
 
 ![4](https://github.com/liyansong2018/ReverseWidget/blob/master/images/pyqt-wiki4.png)
