@@ -17,9 +17,9 @@ pip install PyCryptodome==3.17 lxml==4.9.2 -i https://pypi.tuna.tsinghua.edu.cn/
 
 PyCryptodome 是 Python 密码学库 PyCrypto 延申版本，使用时，需要将其名称改为 Crypto，否在会找不到相应的模块。找到模块的安装路径 `\Lib\site-packages`，修改相应名称即可。
 
-### 0x22 修改 PyQT5 自动生成的 pyhon 脚本，以适配软件的可视化界面
+### 0x22 微调资源文件路径
 
-**如果没有使用 PyQT5 修改 .ui 文件，可以忽略本章节**
+修改 PyQT5 自动生成的 pyhon 脚本，以适配软件的可视化界面，**如果没有使用 PyQT5 修改 .ui 文件，可以忽略本章节**
 
 设置本应用的默认窗口大小
 
