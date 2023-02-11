@@ -31,7 +31,7 @@ MainWindow.resize(1139, 600)
 icon.addPixmap(QtGui.QPixmap("ui/resources/pictures/encrypt.png")
 ```
 
-## 0x30 打包Windows可执行程序
+# 0x30 打包Windows可执行程序
 
 1.生成 release 可以直接运行的 exe
 
