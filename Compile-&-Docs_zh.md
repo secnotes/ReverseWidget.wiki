@@ -1,12 +1,12 @@
 # 编译和文档
 
-这是业余时间编写的一个软件，可能存在一些Bug，正在不断完善中，恳请谅解
+Windows环境下，如何将python编写的工具打包。
 
 ## 0x10 下载依赖
 
 ```shell
-pip install pyqt5 pyqt5-tools keystone-engine capstone -i https://pypi.tuna.tsinghua.edu.cn/simple/
-pip install PyCryptodome -i https://pypi.tuna.tsinghua.edu.cn/simple/
+pip install pyqt5==5.15.7 keystone-engine==0.9.2 capstone==5.0.0 -i https://pypi.tuna.tsinghua.edu.cn/simple/
+pip install PyCryptodome==3.17 lxml==4.9.2 -i https://pypi.tuna.tsinghua.edu.cn/simple/
 ```
 
 如果提示  error: Microsoft Visual C++ 14.0 is required. Get it with "Build Tools for Visual Studio"，则需要微软的 Visual C++ 库（仅仅下载该文件并不能解决问题）点击[链接](https://visualstudio.microsoft.com/visual-cpp-build-tools/)，下载好的工具包中，选择 `C++ build tools`，大概一两个G，安装好后重启即可。
@@ -33,7 +33,7 @@ MainWindow.resize(1139, 600)
 icon.addPixmap(QtGui.QPixmap("ui/resources/pictures/encrypt.png")
 ```
 
-### 0x30 编译
+### 0x30 打包Windows可执行程序
 
 1.生成 release 可以直接运行的 exe
 
