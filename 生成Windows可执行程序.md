@@ -1,4 +1,4 @@
-本文档用于解释，Windows环境下，如何将python编写的工具打包为`.exe`可执行程序。
+本文档用于解释，Windows环境下，如何将python编写的工具打包为`.exe`可执行程序。（当前`build.py` 和 `publish.py` 已经集成了下面的流程，并且支持macOS和Linux）
 
 # 0x10 下载依赖
 
